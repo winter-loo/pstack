@@ -5,7 +5,12 @@ A Codex-native port of
 It packages pstack's engineering skills and playbooks as an installable Codex
 marketplace plugin and provides matching Codex custom-agent profiles.
 
-The `codex` branch provides the Codex plugin. The `main` branch provides the Antigravity plugin. Keep each branch in its own checkout when both agents are installed.
+| AI agent | Branch | Installation |
+| --- | --- | --- |
+| Antigravity | `main` (default) | [Install the native Antigravity plugin](https://github.com/winter-loo/pstack/blob/main/README.md#install) |
+| Codex | `codex` | [Install the Codex marketplace plugin and agent profiles](https://github.com/winter-loo/pstack/blob/codex/README.md#install) |
+
+Keep each branch in its own checkout when both agents are installed.
 
 ## Install
 
