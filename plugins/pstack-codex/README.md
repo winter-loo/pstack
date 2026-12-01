@@ -41,7 +41,7 @@ The Cursor-only Grok Bot webhook and Benny automation sources are retained
 under `upstream-cursor-only/` for provenance but are not registered in Codex.
 See `CODEX_PORT.md` for the runtime mapping.
 
-The `codex` branch of `winter-loo/pstack-antigravity` contains the marketplace and installation instructions. This branch builds on the [ColdTbrew Codex port](https://github.com/ColdTbrew/pstack-codex).
+The `codex` branch of `winter-loo/pstack` contains the marketplace and installation instructions. This branch builds on the [ColdTbrew Codex port](https://github.com/ColdTbrew/pstack-codex).
 
 Original pstack is by Lauren Tan and distributed under the MIT license.
 

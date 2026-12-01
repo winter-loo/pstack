@@ -52,5 +52,5 @@ jobs:
           $body
           \`\`\`
 
-          Follow [docs/UPSTREAM_SYNC.md](https://github.com/winter-loo/pstack-antigravity/blob/codex/docs/UPSTREAM_SYNC.md)."
+          Follow [docs/UPSTREAM_SYNC.md](https://github.com/winter-loo/pstack/blob/codex/docs/UPSTREAM_SYNC.md)."
           fi

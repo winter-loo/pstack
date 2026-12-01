@@ -1,12 +1,12 @@
 {
   "name": "pstack-codex",
-  "version": "0.15.50+codex.20261201000326.local.3",
+  "version": "0.15.50+codex.20261201000326.local.4",
   "description": "A Codex-native port of pstack's rigorous engineering workflows, principles, and multi-agent playbooks.",
   "author": {
     "name": "Lauren Tan; Codex port by seunghyuk-DQ"
   },
-  "homepage": "https://github.com/winter-loo/pstack-antigravity",
-  "repository": "https://github.com/winter-loo/pstack-antigravity",
+  "homepage": "https://github.com/winter-loo/pstack",
+  "repository": "https://github.com/winter-loo/pstack",
   "license": "MIT",
   "keywords": [
     "pstack",
@@ -27,7 +27,7 @@
       "Write",
       "Multi-agent"
     ],
-    "websiteURL": "https://github.com/winter-loo/pstack-antigravity",
+    "websiteURL": "https://github.com/winter-loo/pstack",
     "defaultPrompt": [
       "$pstack-codex:poteto-mode investigate, implement, and verify this task.",
       "$pstack-codex:interrogate run an adversarial review of the current diff.",

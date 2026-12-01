@@ -455,9 +455,9 @@ def build_candidate(source: Path, candidate: Path, version: str, changed: bool) 
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     if changed:
         manifest["version"] = f"{version}+codex.{cachebuster()}"
-    manifest["homepage"] = "https://github.com/winter-loo/pstack-antigravity"
-    manifest["repository"] = "https://github.com/winter-loo/pstack-antigravity"
-    manifest["interface"]["websiteURL"] = "https://github.com/winter-loo/pstack-antigravity"
+    manifest["homepage"] = "https://github.com/winter-loo/pstack"
+    manifest["repository"] = "https://github.com/winter-loo/pstack"
+    manifest["interface"]["websiteURL"] = "https://github.com/winter-loo/pstack"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 
     notes = candidate / "CODEX_PORT.md"

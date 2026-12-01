@@ -24,7 +24,7 @@ directly:
 $pstack-codex:poteto-mode investigate this bug, fix the root cause, and verify it.
 ```
 
-This local edition also includes the suite entry point `$pstack-codex:pstack` and a Codex version of `$pstack-codex:make-bot-ui` from [winter-loo/pstack-antigravity at 815d562](https://github.com/winter-loo/pstack-antigravity/tree/815d562ba20dabcfc208d72e9c66424f7a7a5f5c).
+This local edition also includes the suite entry point `$pstack-codex:pstack` and a Codex version of `$pstack-codex:make-bot-ui` from [winter-loo/pstack at 815d562](https://github.com/winter-loo/pstack/tree/815d562ba20dabcfc208d72e9c66424f7a7a5f5c).
 
 The plugin currently contains 60 skills and 10 custom-agent profiles. The
 custom agents use `gpt-6.2-astra` only for the hardest work, `gpt-6.2-sol` for scoped
