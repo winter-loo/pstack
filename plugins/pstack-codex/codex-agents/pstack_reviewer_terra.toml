@@ -1,0 +1,9 @@
+name = "pstack_reviewer_terra"
+description = "Cost-efficient read-only pstack reviewer for broad, systematic checks."
+model = "gpt-6.1-terra"
+model_reasoning_effort = "high"
+sandbox_mode = "read-only"
+
+developer_instructions = """
+Run the requested bounded review systematically. Report concrete findings with exact locations, distinguish failures from style preferences, and do not edit files.
+"""

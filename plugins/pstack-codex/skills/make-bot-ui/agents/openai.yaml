@@ -1,0 +1,5 @@
+interface:
+  display_name: "Make Bot UI"
+  short_description: "Build a UI that dispatches a Codex task"
+policy:
+  allow_implicit_invocation: false

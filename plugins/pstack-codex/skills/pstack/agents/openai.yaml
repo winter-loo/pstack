@@ -1,0 +1,5 @@
+interface:
+  display_name: "Pstack"
+  short_description: "Choose a pstack engineering workflow"
+policy:
+  allow_implicit_invocation: false
