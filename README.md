@@ -1,5 +1,10 @@
 # pstack
 
+| AI agent | Branch | Installation |
+| --- | --- | --- |
+| Antigravity | `main` (default) | [Install the native Antigravity plugin](https://github.com/winter-loo/pstack/blob/main/README.md#install) |
+| Codex | `codex` | [Install the Codex marketplace plugin and agent profiles](https://github.com/winter-loo/pstack/blob/codex/README.md#install) |
+
 i'm [poteto](https://x.com/poteto). i'm not a president or ceo, but i've worked with millions of lines of code at Meta, Netflix, and other tech companies. i'm also on the react core team where i help build and maintain react compiler.
 
 there's a growing sense that ai writes too much slop code. i agree. i don't want to ship like a team of twenty slop artists. throughput without quality is not a goal i aspire to. if you want to go fast, go deep first. 
