@@ -15,7 +15,7 @@ Every candidate gets the same prompt, so the prompt is the contract.
 1. State the artifact each candidate is producing.
 2. Derive the rubric, 3-6 concrete gradeable criteria for what success looks like on *this* task. It is the picker's tool in Phase D. Candidates only see the task.
 3. Pick the runners from the `arena runners` line in `~/.gemini/config/rules/pstack-models.md`, by default `pro` and `flash`. An `auto` or `inherit` entry runs on the parent model (`Model: "inherit"`). Spawn runners via `invoke_subagent`, keeping at least two runners. Spawn more for multiple design directions, and repeat one model when the work is generation-bound, not judgment-sensitive.
-4. Give each candidate its own output location (a git worktree where possible, otherwise `/var/var/var/var/tmp/arena-<slug>/candidate-<n>/`), per the **separate-before-serializing-shared-state** principle skill.
+4. Give each candidate its own output location (a git worktree where possible, otherwise `/var/tmp/arena-<slug>/candidate-<n>/`), per the **separate-before-serializing-shared-state** principle skill.
 
 ## Phase B: Fan out
 

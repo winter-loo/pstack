@@ -202,7 +202,7 @@ def adapt_arena_and_swarm() -> None:
         arena,
         flags=re.DOTALL,
     )
-    arena = arena.replace("/tmp/arena-<slug>/", "/var/tmp/arena-<slug>/")
+    arena = re.sub(r"(?:/var)*/tmp/arena-<slug>/", "/var/tmp/arena-<slug>/", arena)
     write("skills/arena/SKILL.md", arena)
 
     swarm = read("skills/swarm/SKILL.md")
