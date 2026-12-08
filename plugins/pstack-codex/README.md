@@ -20,7 +20,7 @@ Useful direct workflows include `$pstack-codex:how`, `$pstack-codex:why`,
 
 Use `$pstack-codex:ketchup` for a read-only catch-up on this chat since your
 last message, including pending decisions. Use `$pstack-codex:recall` to
-rebuild context on a topic across chats. Use `$pstack-codex:pstack` to choose a workflow or `$pstack-codex:make-bot-ui` to put a page in front of a Codex task. All 60 skills are explicit-only.
+rebuild context on a topic across chats. Use `$pstack-codex:pstack` to choose a workflow or `$pstack-codex:make-bot-ui` to put a page in front of a Codex task. All 61 skills are explicit-only.
 
 Use `$pstack-codex:in-your-own-words` to restate the goal before work, and `$pstack-codex:sharpen` to rewrite the prompt with expert methods, prototype decisions an experiment can settle, and an outside check, without doing the task. When you can't name what you're building, use `$pstack-codex:reframe` to learn the expert terms, with checked sources and analogies from neighboring fields, and get your description rewritten with them.
 

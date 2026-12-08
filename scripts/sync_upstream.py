@@ -103,6 +103,10 @@ MANUAL_SOURCE_PATHS = {
 MANUAL_SOURCE_PREFIXES = ("agents/",)
 
 REPLACEMENTS = [
+    ("`CLAUDE.md`", "`AGENTS.md`"),
+    ("`AGENTS.md`, `AGENTS.md`", "`AGENTS.md`"),
+    ("`AGENTS.md` and `AGENTS.md`", "`AGENTS.md`"),
+    (".cursor/rules/", ".agents/rules/"),
     ("name: Poteto Mode", "name: poteto-mode"),
     ('subagent_type: "poteto-agent"', 'agent type `poteto_agent`'),
     ('subagent_type: "Comment Sicko"', 'agent type `comment_sicko`'),

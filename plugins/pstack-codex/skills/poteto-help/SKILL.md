@@ -87,6 +87,7 @@ The usual entry point for a requested non-trivial task is `$pstack-codex:poteto-
 | Turn their own working habits into a personal mode skill | [`$pstack-codex:automate-me`](../automate-me/SKILL.md) |
 | Turn what a finished task taught into skill edits | [`$pstack-codex:reflect`](../reflect/SKILL.md) |
 | Stop agents from repeating the same mistakes in this repo | [`$pstack-codex:correct`](../correct/SKILL.md) |
+| Audit agent-facing prose, replace enforceable rules with code and checks, and prune the rest by blinded ablation | [`$pstack-codex:no-prose`](../no-prose/SKILL.md) |
 | Find their way around pstack | `$pstack-codex:poteto-help` |
 
 

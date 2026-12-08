@@ -31,7 +31,7 @@ $pstack-codex:poteto-mode investigate this bug, fix the root cause, and verify i
 
 This local edition also includes the suite entry point `$pstack-codex:pstack` and a Codex version of `$pstack-codex:make-bot-ui` from [winter-loo/pstack at 815d562](https://github.com/winter-loo/pstack/tree/815d562ba20dabcfc208d72e9c66424f7a7a5f5c).
 
-The plugin currently contains 60 skills and 10 custom-agent profiles. The
+The plugin currently contains 61 skills and 10 custom-agent profiles. The
 custom agents use `gpt-6.2-astra` only for the hardest work, `gpt-6.2-sol` for scoped
 implementation and general review, and `gpt-6.1-terra` for exploration and bounded mechanical work.
 See the [model routing policy](plugins/pstack-codex/skills/poteto-mode/references/model-routing.md)

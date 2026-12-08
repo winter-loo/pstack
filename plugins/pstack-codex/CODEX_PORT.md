@@ -1,6 +1,6 @@
 # pstack-codex port notes
 
-This package derives from `cursor/plugins/pstack` 0.15.50 under the MIT license.
+This package derives from `cursor/plugins/pstack` 0.15.51 under the MIT license.
 
 The Codex port packages the reusable skills as a Codex plugin and provides
 standalone custom-agent TOML files under `codex-agents/`. Cursor-only Grok Bot
@@ -301,3 +301,7 @@ The update pins `cursor/plugins` at
 All 57 registered skills use `allow_implicit_invocation: false`. Invoke them
 explicitly with `$pstack-codex:<skill-name>`. The upstream converter applies
 this policy to every skill, including skills added by future updates.
+
+## Upstream 0.15.51 reconciliation
+
+Added the explicit `no-prose` skill and discovery entry. Ported preregistration, repeated trials, deterministic grading, contamination checks, and blinded prose comparisons into the Codex eval workflow. Kept Codex agent profiles and task-scoped evidence. Converted rule-file paths for Codex.
