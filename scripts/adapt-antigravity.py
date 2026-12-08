@@ -284,6 +284,9 @@ a few things `poteto-mode` references:
 def adapt_markdown_sweep() -> None:
     """Apply consistent Antigravity replacements across all markdown and yaml files."""
     replacements = [
+        ("`CLAUDE.md`", "`GEMINI.md`"),
+        (".cursor/rules/", ".agents/rules/"),
+        ("Read each candidate's local transcript under the active workspace's `agent-transcripts/` directory (the system prompt names this path).", "Read each candidate's local transcript from `<appDataDir>/brain/<conversation-id>/.system_generated/logs/transcript.jsonl`."),
         ("~/.cursor/rules/pstack-models.mdc", "~/.gemini/config/rules/pstack-models.md"),
         ("pstack-models.mdc", "pstack-models.md"),
         ("https://github.com/cursor/plugins/blob/main/pstack/", "https://github.com/poteto/pstack/blob/main/"),
